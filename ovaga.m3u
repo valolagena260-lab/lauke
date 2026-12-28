@@ -1403,7 +1403,7 @@ https://akashgo-obiramtv.emonsa4.workers.dev/hum-sitaray-hd.m3u8|Origin=https://
 https://akashgo-obiramtv.emonsa4.workers.dev/hum-tv-hd.m3u8|Origin=https://obiramtvlive.pages.dev&Referer=https://obiramtvlive.pages.dev/
 #EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1796257879601.png"  group-title="MY BC",News 24 HD
 https://akashgo-obiramtv.emonsa4.workers.dev/news-24-hd.m3u8|Origin=https://obiramtvlive.pages.dev&Referer=https://obiramtvlive.pages.dev/
-#EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1798312509659.png"  group-title="MY BC",PL Live 1
+#EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1798404308139.png"  group-title="MY BC",PL Live 1
 https://akashgo-obiramtv.emonsa4.workers.dev/pl-live-1.m3u8|Origin=https://obiramtvlive.pages.dev&Referer=https://obiramtvlive.pages.dev/
 #EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1798303508039.png"  group-title="MY BC",PL Live 2
 https://akashgo-obiramtv.emonsa4.workers.dev/pl-live-2.m3u8|Origin=https://obiramtvlive.pages.dev&Referer=https://obiramtvlive.pages.dev/

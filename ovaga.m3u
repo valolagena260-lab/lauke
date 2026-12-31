@@ -1425,6 +1425,8 @@ https://akashgo-obiramtv.emonsa4.workers.dev/hum-sitaray-hd.m3u8|Origin=https://
 https://akashgo-obiramtv.emonsa4.workers.dev/hum-tv-hd.m3u8|Origin=https://obiramtvlive.pages.dev&Referer=https://obiramtvlive.pages.dev/
 #EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1798427863524.png"  group-title="MY BC",PL Live 1
 https://akashgo-obiramtv.emonsa4.workers.dev/pl-live-1.m3u8|Origin=https://obiramtvlive.pages.dev&Referer=https://obiramtvlive.pages.dev/
+#EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1798689749587.png"  group-title="MY BC",News 24 HD
+https://akashgo-obiramtv.emonsa4.workers.dev/news-24-hd.m3u8|Origin=https://obiramtvlive.pages.dev&Referer=https://obiramtvlive.pages.dev/
 #EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1798303508039.png"  group-title="MY BC",PL Live 2
 https://akashgo-obiramtv.emonsa4.workers.dev/pl-live-2.m3u8|Origin=https://obiramtvlive.pages.dev&Referer=https://obiramtvlive.pages.dev/
 #EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1798303268259.png"  group-title="MY BC",PL Live 3
@@ -1441,13 +1443,9 @@ https://akashgo-obiramtv.emonsa4.workers.dev/sony-sports-ten-2.m3u8|Origin=https
 https://akashgo-obiramtv.emonsa4.workers.dev/trt-world-hd.m3u8|Origin=https://obiramtvlive.pages.dev&Referer=https://obiramtvlive.pages.dev/
 #EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1745304841482.png"  group-title="MY BC",Ten Cricket
 https://akashgo-obiramtv.emonsa4.workers.dev/ten-cricket.m3u8|Origin=https://obiramtvlive.pages.dev&Referer=https://obiramtvlive.pages.dev/
+#EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1798689579712.png"  group-title="MY BC",Sony Sports TEN 5
+https://akashgo-obiramtv.emonsa4.workers.dev/sony-sports-ten-5.m3u8|Origin=https://obiramtvlive.pages.dev&Referer=https://obiramtvlive.pages.dev/
 #EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1792396651951.png"  group-title="MY BC",Zee TV
 https://akashgo-obiramtv.emonsa4.workers.dev/zee-tv.m3u8|Origin=https://obiramtvlive.pages.dev&Referer=https://obiramtvlive.pages.dev/
 #EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1770379038530.png"  group-title="MY BC",BuddyStar HD
 https://akashgo-obiramtv.emonsa4.workers.dev/buddystar-hd.m3u8|Origin=https://obiramtvlive.pages.dev&Referer=https://obiramtvlive.pages.dev/
-#EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1798638549960.png"  group-title="MY BC",PL Live 5
-https://akashgo-obiramtv.emonsa4.workers.dev/pl-live-5.m3u8|Origin=https://obiramtvlive.pages.dev&Referer=https://obiramtvlive.pages.dev/
-#EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1798637837793.png"  group-title="MY BC",PL Live 6
-https://akashgo-obiramtv.emonsa4.workers.dev/pl-live-6.m3u8|Origin=https://obiramtvlive.pages.dev&Referer=https://obiramtvlive.pages.dev/
-#EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1798638038360.png"  group-title="MY BC",PL Live 7
-https://akashgo-obiramtv.emonsa4.workers.dev/pl-live-7.m3u8|Origin=https://obiramtvlive.pages.dev&Referer=https://obiramtvlive.pages.dev/
